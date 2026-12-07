@@ -1,0 +1,14 @@
+# Exactly 10 prompts, one per line. Lines starting with # are ignored.
+# Idea: cast reference stills for the AI Pools promo videos (aipools/docs/marketing/ai-video).
+# Each line = the video's cast card, word for word, + the README's "full-body portrait, plain background".
+# Order: C SHE, C HE, A HERO, A NEIGHBOUR, E BUILDER, E OWNER, K AGENT, K SELLER, I OWNER, G HERO.
+Photorealistic full-body portrait, plain light grey studio background, soft even daylight, standing, facing the camera, 35mm photo: a woman in her mid 30s, shoulder-length curly brown hair, a mustard-yellow cardigan over a white t-shirt, expressive.
+Photorealistic full-body portrait, plain light grey studio background, soft even daylight, standing, facing the camera, 35mm photo: a man in his mid 30s, short light-brown hair, glasses, a grey hoodie.
+Photorealistic full-body portrait, plain light grey studio background, soft even daylight, standing, facing the camera, 35mm photo: a man in his late 30s, short dark hair, light stubble, wearing a faded navy t-shirt and grey shorts, barefoot in sandals; friendly, slightly tired face.
+Photorealistic full-body portrait, plain light grey studio background, soft even daylight, standing, facing the camera, 35mm photo: a man in his 50s with a sunburnt face, sunglasses pushed up on his head, a colourful Hawaiian shirt.
+Photorealistic full-body portrait, plain light grey studio background, soft even daylight, standing, facing the camera, 35mm photo: a woman in her early 40s, hair tied back, a plain navy polo shirt with no logo, khaki work trousers, holding a tablet in a rugged case; confident, warm smile.
+Photorealistic full-body portrait, plain light grey studio background, soft even daylight, standing, facing the camera, 35mm photo: a man in his late 50s, grey beard, reading glasses on a cord, a plaid shirt; sceptical at first.
+Photorealistic full-body portrait, plain light grey studio background, soft even daylight, standing, facing the camera, 35mm photo: a woman in her early 30s, sleek dark hair in a low ponytail, a camel blazer over a black top, a slim tablet in a leather cover; calm and friendly.
+Photorealistic full-body portrait, plain light grey studio background, soft even daylight, standing, facing the camera, 35mm photo: a man in his 60s, white hair, a cardigan over a collared shirt, arms crossed.
+Photorealistic full-body portrait, plain light grey studio background, soft even daylight, standing, facing the camera, 35mm photo: a man in his 40s, tanned, a baseball cap with no logo, a white tank top, board shorts, holding a long pool skimmer net.
+Photorealistic full-body portrait, plain light grey studio background, soft even daylight, standing, facing the camera, 35mm photo: a woman in her late 20s, a short black bob, a denim jacket over a striped top, sceptical but curious.

@@ -1,0 +1,140 @@
+{
+  "mode": "endpoint",
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "gpu": "L40S",
+  "region": "eu-north1",
+  "created_at_utc": "2026-12-07T20:39:39.414196+00:00",
+  "running_at_utc": "2026-12-07T20:40:56.759064+00:00",
+  "ready_at_utc": "2026-12-07T20:40:56.759064+00:00",
+  "done_at_utc": "2026-12-07T20:41:22.133699+00:00",
+  "startup_s": 77.34,
+  "load_s": 0.0,
+  "latency_s": [
+    5.9543,
+    2.053,
+    2.1652,
+    2.1068,
+    2.2006,
+    2.1491,
+    2.2255,
+    2.1351,
+    2.1757,
+    2.1303
+  ],
+  "median_s": 2.1571,
+  "total_generation_s": 25.2956,
+  "create_to_done_s": 102.72,
+  "params": {
+    "size": "832x1216",
+    "num_inference_steps": 20,
+    "guidance_scale": 4.5,
+    "negative_prompt": "text, captions, logos, watermarks, brand names, readable signs, distorted hands, extra fingers, deformed face, cropped feet, screen content, UI"
+  },
+  "assets": [
+    {
+      "file": "asset-01.png",
+      "seed": 7,
+      "prompt": "Photorealistic full-body portrait, plain light grey studio background, soft even daylight, standing, facing the camera, 35mm photo: a woman in her mid 30s, shoulder-length curly brown hair, a mustard-yellow cardigan over a white t-shirt, expressive.",
+      "latency_s": 5.9543,
+      "bytes": 1476190,
+      "sha256": "d1869e064739059aa2343bc443a9e4e96f5009a721dd09d7c41e35bb8ebc9b88"
+    },
+    {
+      "file": "asset-02.png",
+      "seed": 8,
+      "prompt": "Photorealistic full-body portrait, plain light grey studio background, soft even daylight, standing, facing the camera, 35mm photo: a man in his mid 30s, short light-brown hair, glasses, a grey hoodie.",
+      "latency_s": 2.053,
+      "bytes": 1040901,
+      "sha256": "6e46f0edfdb67d5032e19c27636952e051cac59ab6640dd35dd76744fbf5c5bf"
+    },
+    {
+      "file": "asset-03.png",
+      "seed": 9,
+      "prompt": "Photorealistic full-body portrait, plain light grey studio background, soft even daylight, standing, facing the camera, 35mm photo: a man in his late 30s, short dark hair, light stubble, wearing a faded navy t-shirt and grey shorts, barefoot in sandals; friendly, slightly tired face.",
+      "latency_s": 2.1652,
+      "bytes": 1309317,
+      "sha256": "e44942632a44e2d7c5931f11862aa78bbc165975f644934ca23c3f44bb934367"
+    },
+    {
+      "file": "asset-04.png",
+      "seed": 10,
+      "prompt": "Photorealistic full-body portrait, plain light grey studio background, soft even daylight, standing, facing the camera, 35mm photo: a man in his 50s with a sunburnt face, sunglasses pushed up on his head, a colourful Hawaiian shirt.",
+      "latency_s": 2.1068,
+      "bytes": 1614870,
+      "sha256": "92d579b5cccc7aa2266f25bc675b378ff20fe8a77d61b9ff0fd3da2d3712b237"
+    },
+    {
+      "file": "asset-05.png",
+      "seed": 11,
+      "prompt": "Photorealistic full-body portrait, plain light grey studio background, soft even daylight, standing, facing the camera, 35mm photo: a woman in her early 40s, hair tied back, a plain navy polo shirt with no logo, khaki work trousers, holding a tablet in a rugged case; confident, warm smile.",
+      "latency_s": 2.2006,
+      "bytes": 1232632,
+      "sha256": "eeab4f7fba50ad5bd7bdab95bdc56c5d46609d0c2cb79099d79f7a51c2e1f51e"
+    },
+    {
+      "file": "asset-06.png",
+      "seed": 12,
+      "prompt": "Photorealistic full-body portrait, plain light grey studio background, soft even daylight, standing, facing the camera, 35mm photo: a man in his late 50s, grey beard, reading glasses on a cord, a plaid shirt; sceptical at first.",
+      "latency_s": 2.1491,
+      "bytes": 1466498,
+      "sha256": "8175d35cb6c0ddccca91ccfed2adedfb35cbf4089db3f5dbb4634290b8a26017"
+    },
+    {
+      "file": "asset-07.png",
+      "seed": 13,
+      "prompt": "Photorealistic full-body portrait, plain light grey studio background, soft even daylight, standing, facing the camera, 35mm photo: a woman in her early 30s, sleek dark hair in a low ponytail, a camel blazer over a black top, a slim tablet in a leather cover; calm and friendly.",
+      "latency_s": 2.2255,
+      "bytes": 1335519,
+      "sha256": "de0279e0532dc0cf9500887ade8cff6ffe7912c7a906bc81566803c48c0831ed"
+    },
+    {
+      "file": "asset-08.png",
+      "seed": 14,
+      "prompt": "Photorealistic full-body portrait, plain light grey studio background, soft even daylight, standing, facing the camera, 35mm photo: a man in his 60s, white hair, a cardigan over a collared shirt, arms crossed.",
+      "latency_s": 2.1351,
+      "bytes": 1518644,
+      "sha256": "2a28a1d915c31180443aa16b387296ed688813fc3b0e5a7e2bb9c5c95b8690e2"
+    },
+    {
+      "file": "asset-09.png",
+      "seed": 15,
+      "prompt": "Photorealistic full-body portrait, plain light grey studio background, soft even daylight, standing, facing the camera, 35mm photo: a man in his 40s, tanned, a baseball cap with no logo, a white tank top, board shorts, holding a long pool skimmer net.",
+      "latency_s": 2.1757,
+      "bytes": 1343522,
+      "sha256": "b41c275b83560514efe687291b9dd5851828cc4840e199239a4a53719082ea24"
+    },
+    {
+      "file": "asset-10.png",
+      "seed": 16,
+      "prompt": "Photorealistic full-body portrait, plain light grey studio background, soft even daylight, standing, facing the camera, 35mm photo: a woman in her late 20s, a short black bob, a denim jacket over a striped top, sceptical but curious.",
+      "latency_s": 2.1303,
+      "bytes": 1687933,
+      "sha256": "16f87fb56e30e4df451829f7daeccbe88c34e219e12eed2649acd99a0e597a03"
+    }
+  ],
+  "poll_log": [
+    {
+      "t": "2026-12-07T20:39:39.639414+00:00",
+      "state": "down",
+      "detail": "404 {\"type\":\"about:blank\",\"title\":\"Not Found\",\"status\":404,\"detail\":\"No tunnel has t"
+    },
+    {
+      "t": "2026-12-07T20:40:56.759064+00:00",
+      "state": "ready",
+      "detail": "200"
+    }
+  ],
+  "note": "Times are measured from this laptop: latency includes network and the response transfer. startup = Create -> first 502 from the container; load = first 502 -> /v1/models 200.",
+  "cost": {
+    "price_per_hour_usd": 0.7492,
+    "fixed_s": 77.34,
+    "F_usd": 0.016095,
+    "c_usd": 0.00044892,
+    "per_asset_usd": {
+      "1": 0.01654423,
+      "10": 0.00205845,
+      "100": 0.00060987,
+      "1000": 0.00046501
+    }
+  }
+}
